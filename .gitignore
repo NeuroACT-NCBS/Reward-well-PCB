@@ -5,3 +5,6 @@ _autosave-*
 *.kicad_sch-bak
 ~*.lck
 fp-info-cache
+
+# Fab exports (regenerate from the board)
+prototypes/
