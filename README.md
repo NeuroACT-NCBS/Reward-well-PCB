@@ -29,7 +29,7 @@ See the [library README](https://github.com/NeuroACT-NCBS/NeuroACT-KiCad-librari
 
 ## Manufacturing
 
-`gerber_to_order/` contains the Gerber files zipped for ordering from JLCPCB.
+Gerber and drill files are not kept in the repository. Export them from the PCB editor (**File → Fabrication Outputs**) into `gerber_to_order/`, which git ignores, and zip them for the fab.
 
 ## License
 
